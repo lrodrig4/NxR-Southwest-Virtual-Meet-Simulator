@@ -2571,4 +2571,4 @@ export const GIRLS_OCR_DATA = `
 153 Kaylee Perrin 12 Chap City Distance 18:49.12 99
 154 Malia Salcido 12 UNA-AZ 18:49.31
 155 Olivia White 11 Coronado Cougars 18:49.53 100
-156 Grace Montoya 11 Los Alamos XC Club 1
+`;
